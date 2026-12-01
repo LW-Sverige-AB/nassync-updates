@@ -14,7 +14,7 @@ Description: File Manager for this computer and the office Synology NAS
  folders kept in sync, on the office network or through the VPN tunnel for
  users who are allowed. Includes the nassynccmd command line tool.
 Filename: pool/main/n/nassync/nassync_0.1.0_amd64.deb
-Size: 9908584
-MD5sum: bd1d4fef9488f1548be5bd3ba2217602
-SHA256: c0772f5364cb67938b558432fffb2dd0064f1c9e0d8aac4cf0caf0bc5001af6b
+Size: 9908546
+MD5sum: 287733f2f21ea5e06abf9b085213af4a
+SHA256: 0bba7a4691ecd5573ecc3afa1948e898773c5be2341dac33098d2398ebbedb6f
 
