@@ -3,7 +3,7 @@
 pre{background:#f3f5f8;padding:12px;border-radius:6px;overflow:auto}</style>
 <h1>File Manager</h1>
 <p>Install on Zorin OS (open a terminal and paste):</p>
-<pre># (this repository is not signed yet)
-echo "deb [arch=amd64 trusted=yes] https://lw-sverige-ab.github.io/nassync-updates stable main" | sudo tee /etc/apt/sources.list.d/nassync.list
+<pre>wget -qO- https://lw-sverige-ab.github.io/nassync-updates/nassync-archive-keyring.gpg | sudo tee /usr/share/keyrings/nassync-archive-keyring.gpg >/dev/null
+echo "deb [arch=amd64 signed-by=/usr/share/keyrings/nassync-archive-keyring.gpg] https://lw-sverige-ab.github.io/nassync-updates stable main" | sudo tee /etc/apt/sources.list.d/nassync.list
 sudo apt update &amp;&amp; sudo apt install nassync</pre>
 <p>After that, new versions arrive through Software Updater.</p>
