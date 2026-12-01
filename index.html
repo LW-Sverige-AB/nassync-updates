@@ -1,4 +1,9 @@
 <!doctype html><meta charset="utf-8"><title>File Manager</title>
-<style>body{font-family:sans-serif;max-width:720px;margin:40px auto;padding:0 16px;color:#1f2937}</style>
+<style>body{font-family:sans-serif;max-width:720px;margin:40px auto;padding:0 16px;color:#1f2937}
+pre{background:#f3f5f8;padding:12px;border-radius:6px;overflow:auto}</style>
 <h1>File Manager</h1>
-<p>No version has been published yet. Install instructions appear here with the first release.</p>
+<p>Install on Zorin OS (open a terminal and paste):</p>
+<pre># (this repository is not signed yet)
+echo "deb [arch=amd64 trusted=yes] https://lw-sverige-ab.github.io/nassync-updates stable main" | sudo tee /etc/apt/sources.list.d/nassync.list
+sudo apt update &amp;&amp; sudo apt install nassync</pre>
+<p>After that, new versions arrive through Software Updater.</p>
