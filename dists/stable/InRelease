@@ -7,17 +7,17 @@ Suite: stable
 Codename: stable
 Architectures: amd64
 Components: main
-Date: Fri, 04 Dec 2026 07:21:04 +0000
+Date: Mon, 07 Dec 2026 10:01:09 +0000
 MD5Sum:
- 4245e159f179b54304527ed5ac721029 6683 main/binary-amd64/Packages
- 05613533232c5c81eb06975b6209f536 1171 main/binary-amd64/Packages.gz
+ 7c5881a49aac86920966b89e32c2057e 7638 main/binary-amd64/Packages
+ 9bee67e48a5b28d255107b1bc3bfbf66 1253 main/binary-amd64/Packages.gz
 SHA256:
- 4dff3a5b77ce33a0cdda673d7f2673792c4ed6bb23ca6df3c3cbba9d1e1c9f1e 6683 main/binary-amd64/Packages
- 24d1e773685e9c17b53ce10a8bb3a10fee802f871343f11735330d241a01f040 1171 main/binary-amd64/Packages.gz
+ f457766511fe38a364f11a666021bc5f06b4369d42fbc3ed3a1205563a91a6fd 7638 main/binary-amd64/Packages
+ 0d1f7bfcd3c72a943467a61e4ebba562682854eb27108f85b49fae50018ae1ba 1253 main/binary-amd64/Packages.gz
 -----BEGIN PGP SIGNATURE-----
 
-iHUEARYIAB0WIQSidNCyK3Vw1Qjs4Ywy9pCMuHKLyAUCaxJp4AAKCRAy9pCMuHKL
-yOYmAP94IcK7bJrT3rWRyn8Atx8UsTX5X6jZ6uDtpOM6VQRdWgEA0S1hMHbREFAD
-tlVFbAxs85NHy4crxjIwogZ3wdUQ6gI=
-=68Lr
+iHUEARYIAB0WIQSidNCyK3Vw1Qjs4Ywy9pCMuHKLyAUCaxaD5QAKCRAy9pCMuHKL
+yJpMAQCtcHVkCvf32PHwcLwR0+/08zvtdR+zvAtvdFP1TZUumgEAvGHM6izvL93R
+SRMwEOKjQ0ZvOtl9n4Iu4j6/ZegBNwM=
+=oB0K
 -----END PGP SIGNATURE-----
