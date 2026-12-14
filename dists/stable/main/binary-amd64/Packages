@@ -159,6 +159,26 @@ MD5sum: bc63a41f77212dd40b5fe85253cc8d09
 SHA256: b65dee8aa9f8215053c2bc0357110e186e7ffa8840c656f10e7f0897e3696d86
 
 Package: nassync
+Version: 0.2.15
+Architecture: amd64
+Maintainer: File Manager maintainers <nassync@localhost>
+Installed-Size: 33232
+Depends: libc6 (>= 2.35), libgcc-s1, libgl1, libegl1, libxkbcommon0, libx11-6, libxcursor1, libxrandr2, libxi6, libwayland-client0, udisks2
+Recommends: libnotify-bin, xdg-utils
+Section: utils
+Priority: optional
+Homepage: https://lw-sverige-ab.github.io/nassync-updates
+Description: File Manager for this computer and the office Synology NAS
+ File Manager (Filhanterare in Swedish) browses files on this computer and on
+ a Synology NAS through its WebDAV Server, with shared workspaces, sharing and
+ folders kept in sync, on the office network or through the VPN tunnel for
+ users who are allowed. Includes the nassynccmd command line tool.
+Filename: pool/main/n/nassync/nassync_0.2.15_amd64.deb
+Size: 10388244
+MD5sum: bdded8b36a771b827c8943a5483a4ca2
+SHA256: 83ed2c5753827748bbe95a9835ffd859b1004e456596ab6ed32845f8046d72d5
+
+Package: nassync
 Version: 0.2.1
 Architecture: amd64
 Maintainer: File Manager maintainers <nassync@localhost>
